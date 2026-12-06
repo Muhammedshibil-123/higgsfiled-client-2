@@ -1,0 +1,13 @@
+{
+  "name": "studio-video-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for Higgsfield and Vivix video/image generation",
+  "bin": { "studio-video-mcp": "server.mjs" },
+  "scripts": { "start": "node server.mjs", "test": "node --test test.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^3.25.0"
+  }
+}
